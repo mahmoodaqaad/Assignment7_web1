@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+
+<div class="container">
+
+    <h1>My To-Do List</h1>
+    <p class="description">Stay organized and productive</p>
+
+    <!-- مكان كتابة المهمة -->
+
+    <div class="add-task">
+        <input type="text" id="todoInput" placeholder="What needs to be done?">
+        <button id="addBtn">Add</button>
+    </div>
+
+    <!-- ازرار الفلترة -->
+
+    <div class="filters">
+        <button id="all" class="selected">All</button>
+        <button id="active">Active</button>
+        <button id="completed">Completed</button>
+        <button id="clearBtn">Clear Completed</button>
+    </div>
+
+
+    <!-- المهام بتنضاف هون -->
+
+    <ul id="list"></ul>
+
+    <div id="empty">
+        <h1>☑</h1>
+        <p>No tasks yet. Add one above!</p>
+    </div>
+
+    <!-- عدد المهام الي ضايلة -->
+
+    <p class="counter">
+        <span id="count">0</span> tasks remaining
+    </p>
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
